@@ -1,5 +1,3 @@
-# Slack PHP Bot
-
 A PHP implementation for Slack incoming webhooks
 
 ##Components
